@@ -11,29 +11,30 @@ public class PrintVowelsAndNonVowels {
     int counterForU = 0;
     int counterForNonVowels = 0;
 
-    for(int i = 0; i <= charactersGivenByUser.length();){
-      switch(charactersGivenByUser){
-        case "a":
+    for(int i = 0; i < charactersGivenByUser.length(); i++){
+      char characterCheckedBySwitch = charactersGivenByUser.charAt(i);
+      switch(characterCheckedBySwitch){
+        case 'a':
           System.out.printf("%s%n", "a:" + counterForA++);
 
           break;
 
-        case "e":
+        case 'e':
           System.out.printf("%s%n", "e:" + counterForE++);
 
           break;
 
-        case "i":
+        case 'i':
           System.out.printf("%s%n", "i:" + counterForI++);
 
           break;
 
-        case "o":
+        case 'o':
           System.out.printf("%s%n", "o:" + counterForO++);
 
         break;
 
-        case "u":
+        case 'u':
           System.out.printf("%s%n", "u:" + counterForU++);
 
         break;
