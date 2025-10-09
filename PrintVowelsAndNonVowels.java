@@ -1,9 +1,19 @@
 import java.util.Scanner;
 public class PrintVowelsAndNonVowels {
   public static void main(String[] args) {
+    //------------------------------------------------------------------
+    // scanner is opened
+    //------------------------------------------------------------------
     Scanner scan = new Scanner(System.in);
+
+    //------------------------------------------------------------------
+    // String is created
+    //------------------------------------------------------------------
     String charactersGivenByUser = scan.next();
 
+    //------------------------------------------------------------------
+    // variables are named to create the counters
+    //------------------------------------------------------------------
     int counterForA = 0;
     int counterForE = 0;
     int counterForI = 0;
@@ -11,6 +21,9 @@ public class PrintVowelsAndNonVowels {
     int counterForU = 0;
     int counterForNonVowels = 0;
 
+    //------------------------------------------------------------------
+    // for loop is created to read all characters in the string
+    //------------------------------------------------------------------
     for(int i = 0; i < charactersGivenByUser.length(); i++){
       char characterCheckedBySwitch = charactersGivenByUser.charAt(i);
       switch(characterCheckedBySwitch){
@@ -39,6 +52,10 @@ public class PrintVowelsAndNonVowels {
 
         break;
 
+
+        //--------------------------------------------------------------
+        // defalt in this code checks for any Non-Vowels
+        //--------------------------------------------------------------
         default:
           System.out.printf("%s%n", "Non-Vowel:" + ++counterForNonVowels);
 
