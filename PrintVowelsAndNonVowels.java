@@ -44,5 +44,6 @@ public class PrintVowelsAndNonVowels {
         break;
       }
     }
+  scan.close();
   }
 }
