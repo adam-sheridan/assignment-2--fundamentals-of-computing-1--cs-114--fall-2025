@@ -1,6 +1,9 @@
 import java.util.Scanner;
 public class PrintVowelsAndNonVowels {
   public static void main(String[] args) {
+
+    System.out.println("Please enter a string of characters into the terminal.");
+
     //------------------------------------------------------------------
     // scanner is opened
     //------------------------------------------------------------------
@@ -52,6 +55,28 @@ public class PrintVowelsAndNonVowels {
 
         break;
 
+        //---------------------------------------------------------------------------
+        // Empty statements so the code does not cout uppercase vowels as Non-Vowels
+        //---------------------------------------------------------------------------
+        case 'A':
+
+        break;
+
+        case 'E':
+
+        break;
+
+        case 'I':
+
+        break;
+
+        case 'O':
+
+        break;
+
+        case 'U':
+
+        break;
 
         //--------------------------------------------------------------
         // defalt in this code checks for any Non-Vowels
