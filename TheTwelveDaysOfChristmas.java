@@ -1,11 +1,13 @@
 public class TheTwelveDaysOfChristmas{
   public static void main(String[] args) {
     for(int i = 1; i <= 12; i++){
+
       //------------------------------------------
       // These lyrics stay constant the whole song
       //------------------------------------------
       String startingWordsOnThe = "On the ";
       String middleLyrics = " day of Christmas, my true love sent to me";
+
       //------------------------------------------
       // Lyrics for each day's gift
       //------------------------------------------
@@ -22,66 +24,69 @@ public class TheTwelveDaysOfChristmas{
       String eleventhDayGift = "Eleven pipers piping,";
       String twelfthDayGift = "Twelve drummers drumming,";
 
+      //----------------------------------------------------------------
+      // Switch statement for the first lyrics and the suffix on the day
+      //----------------------------------------------------------------
       switch(i){
 
         case 1:
           if(i == 1)
           System.out.printf("%s%n", startingWordsOnThe + i + "st" + middleLyrics);
 
-
         case 2:
           if(i == 2)
           System.out.printf("%s%n", startingWordsOnThe + i + "nd" + middleLyrics);
-
 
         case 3:
           if(i == 3)
           System.out.printf("%s%n", startingWordsOnThe + i + "rd" + middleLyrics);
 
-
         default:
           if(i > 3)
           System.out.printf("%s%n", startingWordsOnThe + i + "th" + middleLyrics);
-
       }
-        switch(i){
 
-          case 12:
-            System.out.printf("%s%n", twelfthDayGift);
+      //----------------------------------------------------------------
+      // Switch statement that prints out the gifts for each of the days
+      //----------------------------------------------------------------
+      switch(i){
 
-          case 11:
-            System.out.printf("%s%n", eleventhDayGift);
+        case 12:
+          System.out.printf("%s%n", twelfthDayGift);
 
-          case 10:
-            System.out.printf("%s%n", tenthDayGift);
+        case 11:
+          System.out.printf("%s%n", eleventhDayGift);
 
-          case 9:
-            System.out.printf("%s%n", ninthDayGift);
+        case 10:
+          System.out.printf("%s%n", tenthDayGift);
 
-          case 8:
-            System.out.printf("%s%n", eighthDayGift);
+        case 9:
+          System.out.printf("%s%n", ninthDayGift);
 
-          case 7:
-            System.out.printf("%s%n", seventhDayGift);
+        case 8:
+          System.out.printf("%s%n", eighthDayGift);
 
-          case 6:
-            System.out.printf("%s%n", sixthDayGift);
+        case 7:
+          System.out.printf("%s%n", seventhDayGift);
 
-          case 5:
-            System.out.printf("%s%n", fifthDayGift);
+        case 6:
+          System.out.printf("%s%n", sixthDayGift);
 
-          case 4:
-            System.out.printf("%s%n", fourthDayGift);
+        case 5:
+          System.out.printf("%s%n", fifthDayGift);
 
-          case 3:
-            System.out.printf("%s%n", thirdDayGift);
+        case 4:
+          System.out.printf("%s%n", fourthDayGift);
 
-          case 2:
-            System.out.printf("%s%n", secondDayGift);
+        case 3:
+          System.out.printf("%s%n", thirdDayGift);
 
-          case 1:
-            System.out.printf("%s%n", firstDayGift);
-        }
+        case 2:
+          System.out.printf("%s%n", secondDayGift);
+
+        case 1:
+          System.out.printf("%s%n", firstDayGift);
       }
     }
   }
+}
